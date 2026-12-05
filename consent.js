@@ -3,7 +3,7 @@
    No library, no dependency. */
 (function () {
   'use strict';
-  var MEASUREMENT_ID = 'G-XXXXXXXXXX';      // GA4 web stream ID
+  var MEASUREMENT_ID = 'G-F7Z9HC7QWP';      // GA4 web stream ID
   var CONSENT_VERSION = 1;                  // bump when the policy changes: everyone is asked again
   var MAX_AGE_MS = 182 * 24 * 60 * 60 * 1000; // 6 months
   var KEY = 'wisp_consent';
