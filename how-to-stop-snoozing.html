@@ -71,5 +71,6 @@ document.querySelectorAll('.toons').forEach(function(t){var tr=t.querySelector('
 function step(d){var w=tr.querySelector('.toon').getBoundingClientRect().width+14;tr.scrollBy({left:d*w,behavior:'smooth'});}
 t.querySelector('.toon-prev').onclick=function(){step(-1)};t.querySelector('.toon-next').onclick=function(){step(1)};});
 </script>
+<script src="consent.js" defer></script>
 </body>
 </html>
