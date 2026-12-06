@@ -1,0 +1,45 @@
+# Tells Bing (and other IndexNow engines) about every page in sitemap.xml
+# after each publish to main. Runs on GitHub's servers; no secrets needed.
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Check the key file is live
+        run: |
+          KEY=4c51542bf93c1c11434cfb617c99ac2f
+          for i in 1 2 3 4 5 6; do
+            if [ "$(curl -fsS https://willowispalarm.com/$KEY.txt)" = "$KEY" ]; then echo "key live"; exit 0; fi
+            sleep 30
+          done
+          echo "key file not live"; exit 1
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          key = "4c51542bf93c1c11434cfb617c99ac2f"
+          urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", open("sitemap.xml").read())
+          body = json.dumps({
+              "host": "willowispalarm.com",
+              "key": key,
+              "keyLocation": f"https://willowispalarm.com/{key}.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow status", r.status, "for", len(urls), "URLs")
+          except urllib.error.HTTPError as e:
+              print("IndexNow status", e.code, e.read()[:300])
+              if e.code not in (200, 202): raise SystemExit(1)
+          PY
