@@ -1,0 +1,36 @@
+# Will-O-Wisp: Walk Alarm
+
+> Will-O-Wisp (also written Will O Wisp or WillOWisp) is an Android alarm app you switch off by walking to tags you have placed around your home: NFC stickers, printed QR codes or any product barcode. There is no snooze button. Made by JIYAA. Free to download on Google Play; every new account gets all of Pro free for 15 days, then Pro is an optional monthly or yearly subscription.
+
+Key facts:
+- Platform: Android only (Google Play, package com.willowisp.nfcalarm). Not available on iPhone yet.
+- How it works: the alarm rings, you swipe once, then walk to each registered tag in order and tap or scan it; the alarm stops at the last tag.
+- Free version: 1 tag, Normal mode, streaks, badges and the habit calendar.
+- Pro: up to 10 tags per set, Crazy mode, random order, restart-proof ringing, Quiet mode, streak freezes, no ads.
+- For heavy sleepers: Siren and Buzzer alarm sounds.
+- Contact: willowispapp@gmail.com
+
+## Main pages
+
+- [Home](https://willowispalarm.com/): what the app does, Free vs Pro, FAQ
+- [How it works](https://willowispalarm.com/how-it-works.html): setup and the morning walk, step by step
+- [About](https://willowispalarm.com/about.html): why the app was made
+- [Get the app on Google Play](https://play.google.com/store/apps/details?id=com.willowisp.nfcalarm&utm_source=website&utm_medium=llms&utm_campaign=llms)
+
+## Guides
+
+- [NFC alarm app](https://willowispalarm.com/nfc-alarm-app.html)
+- [NFC tags for an alarm: which to buy and where to stick them](https://willowispalarm.com/nfc-tags-for-alarm.html)
+- [QR code and barcode alarm](https://willowispalarm.com/qr-code-alarm-app.html)
+- [Walk to stop alarm](https://willowispalarm.com/walk-to-stop-alarm.html)
+- [No-snooze alarm](https://willowispalarm.com/no-snooze-alarm-app.html)
+- [Alarm for heavy sleepers](https://willowispalarm.com/alarm-for-heavy-sleepers.html)
+- [How to wake up if you sleep through alarms](https://willowispalarm.com/how-to-wake-up-if-you-sleep-through-alarms.html)
+- [How to stop snoozing](https://willowispalarm.com/how-to-stop-snoozing.html)
+- [Why do I turn off my alarm in my sleep?](https://willowispalarm.com/why-do-i-turn-off-my-alarm-in-my-sleep.html)
+- [Alarmy alternative](https://willowispalarm.com/alarmy-alternative.html)
+
+## Policies
+
+- [Privacy policy](https://willowispalarm.com/privacy.html)
+- [Terms of use](https://willowispalarm.com/terms.html)
