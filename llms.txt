@@ -28,6 +28,9 @@ Key facts:
 - [How to wake up if you sleep through alarms](https://willowispalarm.com/how-to-wake-up-if-you-sleep-through-alarms.html)
 - [How to stop snoozing](https://willowispalarm.com/how-to-stop-snoozing.html)
 - [Why do I turn off my alarm in my sleep?](https://willowispalarm.com/why-do-i-turn-off-my-alarm-in-my-sleep.html)
+- [Alarm not ringing on Android](https://willowispalarm.com/alarm-not-ringing-android.html)
+- [Alarm not ringing on Samsung](https://willowispalarm.com/alarm-not-ringing-samsung.html)
+- [Alarm not ringing on Xiaomi, Redmi and POCO](https://willowispalarm.com/alarm-not-ringing-xiaomi.html)
 - [Alarmy alternative](https://willowispalarm.com/alarmy-alternative.html)
 
 ## Policies
