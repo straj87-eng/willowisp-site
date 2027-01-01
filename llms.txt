@@ -1,12 +1,12 @@
 # Will-O-Wisp: Walk Alarm
 
-> Will-O-Wisp (also written Will O Wisp or WillOWisp) is an Android alarm app you switch off by walking to tags you have placed around your home: NFC stickers, printed QR codes or any product barcode. There is no snooze button. Made by JIYAA. Free to download on Google Play; every new account gets all of Pro free for 15 days, then Pro is an optional monthly or yearly subscription.
+> Will-O-Wisp (also written Will O Wisp or WillOWisp) is an Android alarm app you switch off by walking to tags you have placed around your home: NFC stickers, printed QR codes or any product barcode. There is no snooze button. Made by JIYAA. Free to download on Google Play; Pro is optional: monthly, yearly or a one-time lifetime plan through Google Play, with a 7-day free trial on monthly and yearly.
 
 Key facts:
 - Platform: Android only (Google Play, package com.willowisp.nfcalarm). Not available on iPhone yet.
 - How it works: the alarm rings, you swipe once, then walk to each registered tag in order and tap or scan it; the alarm stops at the last tag.
-- Free version: 1 tag, Normal mode, streaks, badges and the habit calendar.
-- Pro: up to 10 tags per set, Crazy mode, random order, restart-proof ringing, Quiet mode, streak freezes, no ads.
+- Free version: 1 tag (up to 10 on your first alarm), Normal mode, repeat days, streaks, 50 badges, the habit calendar and a weekly report.
+- Pro ("you can't cheat it"): Crazy mode, Lock before ring, Power-off guard, restart-proof ringing, Wake-up check, up to 10 tags on every alarm, random order, Quiet mode, monthly and all-time reports, streak freezes, no ads.
 - For heavy sleepers: Siren and Buzzer alarm sounds.
 - Contact: willowispapp@gmail.com
 
@@ -33,6 +33,7 @@ Key facts:
 - [Alarm not ringing on Xiaomi, Redmi and POCO](https://willowispalarm.com/alarm-not-ringing-xiaomi.html)
 - [Alarmy alternative](https://willowispalarm.com/alarmy-alternative.html)
 - [Alarm apps that make you get out of bed: 7 Android options compared](https://willowispalarm.com/best-alarm-apps-to-get-out-of-bed.html)
+- [How to wake up a teenager who sleeps through alarms](https://willowispalarm.com/how-to-wake-up-a-teenager.html)
 
 ## Policies
 
